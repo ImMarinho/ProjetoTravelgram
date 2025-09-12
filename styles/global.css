@@ -38,5 +38,10 @@ a:hover{
 .container {
   padding-inline: 32px;
   max-width: auto;
-  margin-inline-start: auto;
+  margin-inline: auto;
+}
+
+
+.bg-surface-color {
+  background-color: var(--surface-clor);
 }
